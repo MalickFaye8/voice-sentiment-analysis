@@ -1,0 +1,22 @@
+torch>=2.0
+torchaudio>=2.0
+transformers>=4.35
+soundfile>=0.12
+pydub>=0.25
+numpy>=1.24
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+gradio>=4.20
+pydantic>=2.5
+requests>=2.31
+
+# Bonus : evaluation quantitative (WER / accuracy / F1)
+jiwer>=3.0
+scikit-learn>=1.4
+
+# Tests
+pytest>=8.0
+
+# Generation des fichiers audio de demonstration (TTS)
+gTTS>=2.5

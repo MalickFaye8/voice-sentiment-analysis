@@ -1,0 +1,4 @@
+audio_file,reference_transcription,reference_sentiment
+../../data/samples/positif.wav,je suis vraiment tres satisfait du service client l'agent a resolu mon probleme tres rapidement et avec beaucoup de gentillesse merci beaucoup,positif
+../../data/samples/negatif.wav,je suis extremement mecontent j'attends une reponse depuis trois semaines et personne ne me rappelle c'est absolument inadmissible,negatif
+../../data/samples/neutre.wav,je souhaite connaitre les horaires d'ouverture de l'agence ainsi que les documents necessaires pour ouvrir un compte,neutre
